@@ -1,0 +1,8 @@
+{
+  "artifact": "pipeline.zip",
+  "package_id": "max",
+  "python_root": ".",
+  "release_id": "0.0.1",
+  "schema_version": 1,
+  "sha256": "70779467b5a0135e3671edecfe57ac09319b767f6139c976e377f0ed30db56bf"
+}

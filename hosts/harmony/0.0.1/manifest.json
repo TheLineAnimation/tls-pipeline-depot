@@ -1,0 +1,8 @@
+{
+  "artifact": "pipeline.zip",
+  "package_id": "harmony",
+  "python_root": ".",
+  "release_id": "0.0.1",
+  "schema_version": 1,
+  "sha256": "aa80e68158e6eaeb682799677eb0d83550bc3ff7206ab2ac1223aa0d78f58ab8"
+}

@@ -1,0 +1,8 @@
+{
+  "artifact": "pipeline.zip",
+  "package_id": "blender",
+  "python_root": "startup",
+  "release_id": "1.0.7",
+  "schema_version": 1,
+  "sha256": "9f817af85ff3b136e413113b6c172cd7818181454048fb4389f9152aca5dfce8"
+}

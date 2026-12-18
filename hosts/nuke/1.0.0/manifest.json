@@ -1,0 +1,8 @@
+{
+  "artifact": "pipeline.zip",
+  "package_id": "nuke",
+  "python_root": ".",
+  "release_id": "1.0.0",
+  "schema_version": 1,
+  "sha256": "a0e72952d29e3f9336c36e89ad1460df3d4cf0bc403f26fa6b15b3ad740e6a28"
+}

@@ -1,0 +1,8 @@
+{
+  "artifact": "pipeline.zip",
+  "package_id": "maya",
+  "python_root": ".",
+  "release_id": "1.0.0",
+  "schema_version": 1,
+  "sha256": "e854f1f1caf4966b09b9359b6601b96c5714392e6c0ce1af646309f93fce03c1"
+}
