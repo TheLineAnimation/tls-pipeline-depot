@@ -14,14 +14,8 @@
             }
         },
         "blender": {
-            "5.1": {
-                "bundle_version": "1.0.1"
-            },
-            "5.2": {
-                "bundle_version": "1.0.6"
-            },
             "5.3": {
-                "bundle_version": "1.0.6"
+                "bundle_version": "1.0.7"
             }
         },
         "nuke": {
